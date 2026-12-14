@@ -1,0 +1,11 @@
+FOGUEIRA SIMPLES — Unity 6000.5.5f1
+Universal Render Pipeline 17.5.0 | Visual Effect Graph 17.5.0
+
+ABERTURA
+Extraia o ZIP. No Unity Hub, adicione a pasta Fogueira_Simples (Assets, Packages, ProjectSettings). Abra com Unity 6000.5.5f1. A primeira importacao precisa de internet para baixar os pacotes. A cena sera montada pelo editor. Se necessario, use Fogueira > Montar projeto ou Fogueira > Abrir cena. Pressione Play.
+
+EFEITOS
+Quatro grafos VFX nativos: Chamas principais, Chamas menores, Fumaca e Brasas. As chamas usam os flipbooks fornecidos na atividade. Cada grafo tem Spawn, Initialize, Update e Output. O Spawn determina a quantidade; Initialize define posicao, tamanho, cor, vida e velocidade; Update movimenta as particulas; Output renderiza as texturas e curvas ao longo da vida. Os flipbooks sao usados quando a configuracao e aceita; caso contrario o gerador usa uma imagem individual da mesma textura. Nenhum Particle System tradicional. Nenhum script de simulacao durante Play. Os scripts em Assets/Editor apenas montam a cena e os grafos.
+
+EDICAO E DEMONSTRACAO
+Cena: Assets/FogueiraGerada/Fogueira.unity. Grafos: Assets/FogueiraGerada/EfeitosFogueira. Abra os grafos para estudar e ajustar a emissao, velocidade, vida, tamanho, cor e transparencia. Salve as alteracoes. Fogueira > Corrigir efeitos regenera os grafos e perde alteracoes manuais neles; use somente para corrigir falhas. A montagem inicial usa APIs internas do VFX Graph, reaproveitadas da versao Refugio Natural V4. O ZIP foi verificado, mas a compilacao e o resultado visual nao foram testados no editor neste ambiente.
